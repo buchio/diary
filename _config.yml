@@ -1,0 +1,13 @@
+title: LLM活用日記
+description: LLMと一緒に作業した記録を、週次・テーマ別にまとめたブログ。
+lang: ja
+baseurl: "/diary"
+url: "https://buchio.github.io"
+permalink: /:year/:month/:day/:title/
+markdown: kramdown
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
